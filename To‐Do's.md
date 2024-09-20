@@ -27,6 +27,7 @@ Other topics
 
 - [ ] CPUs, threading, kernel, application layer, serialization, etc.
 - [ ] The 12 factor app
+- [ ] significance of C and Rust (with code examples) to show importance with kernels, low-level language
 
 ***
 Also, citations!
