@@ -23,8 +23,9 @@ Write student-friendly explanations
 [Setup ubuntu](setup-ubuntu.md)
 
 ***
-Other topics
+Other
 
+- [ ] Change to step 1 Docker, step 2 GitHub (i.e. add GitHub setup guide)
 - [ ] CPUs, threading, kernel, application layer, serialization, etc.
 - [ ] The 12 factor app
 - [ ] significance of C and Rust (with code examples) to show importance with kernels, low-level language
