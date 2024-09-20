@@ -20,6 +20,7 @@ Write student-friendly explanations
 - [ ] what needs to be done to run Ubuntu on both mac and windows
   - Hint: macOS uses virtualbox, windows can also use but usually uses WSL
   - if no mac users on team, you can leave it as a TODO and add basic info later
+
 [Setup ubuntu](setup-ubuntu.md)
 
 ***
