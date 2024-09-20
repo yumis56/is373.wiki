@@ -27,3 +27,7 @@ Other topics
 
 - [ ] CPUs, threading, kernel, application layer, serialization, etc.
 - [ ] The 12 factor app
+
+***
+Also, citations!
+https://ubuntu.com/blog/containerization-vs-virtualization
