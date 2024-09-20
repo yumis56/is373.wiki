@@ -10,7 +10,7 @@ Write student-friendly explanations
 - [x] virtualization vs. containerization
  - [x] what is virtualization
  - [x] what is containerization
- - [ ] *history* of virtualization and containerization
+ - [x] *history* of virtualization and containerization
 
 [Virtualization & Containerization](virtualization-containerization.md)
 
