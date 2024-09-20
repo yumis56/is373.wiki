@@ -25,6 +25,8 @@ Write student-friendly explanations
 ***
 Other
 
+- [ ] Reorganize to add a "Getting Started" intro section, e.g. physical steps, WHY important to learn
+- [ ] add industry context / namedrop famous companies that use containerization/docker/kubernetes
 - [ ] Change to step 1 Docker, step 2 GitHub (i.e. add GitHub setup guide)
 - [ ] CPUs, threading, kernel, application layer, serialization, etc.
 - [ ] The 12 factor app
