@@ -2,13 +2,13 @@
 If you create your own content, please list the respective image files, so that we can keep track of any missing citations
 ***
 ## Untracked / placeholder images that will be replaced soon
-### Count: 2
+(count: 2)
 - [docker-logo.png](https://github.com/yumis56/is373/blob/main/images/docker-logo.png)
 - [ubuntu-logo.png](https://github.com/yumis56/is373/blob/main/images/ubuntu-logo.png)
 
 ***
 ## Our Original Sources
-Yumi's screenshots (Count: 5)
+Yumi's screenshots (count: 5)
 - [blank-virtual-box.png](https://github.com/yumis56/is373/blob/main/images/blank-virtual-box.png)
 - [vm-setup-1.png](https://github.com/yumis56/is373/blob/main/images/vm-setup-1.png)
 - [vm-setup-2.png](https://github.com/yumis56/is373/blob/main/images/vm-setup-2.png)
@@ -17,8 +17,12 @@ Yumi's screenshots (Count: 5)
 
 ***
 ## Outside Sources
-https://ubuntu.com/blog/containerization-vs-virtualization (Count: 2)
+
+https://ubuntu.com/blog/containerization-vs-virtualization (count: 2)
 - [app-sys-container.png](https://github.com/yumis56/is373/blob/main/images/app-sys-container.png)
 - [traditional-virtual.png](https://github.com/yumis56/is373/blob/main/images/traditional-virtual.png)
+
+https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series.html (count: 1)
+- [amd-128-core.png](https://github.com/yumis56/is373/blob/main/images/amd-128-core.png)
 
 
