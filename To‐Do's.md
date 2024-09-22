@@ -34,5 +34,5 @@ Other
 - [ ] significance of C and Rust (with code examples) to show importance with kernels, low-level language
 
 ***
-Also, citations!
-https://ubuntu.com/blog/containerization-vs-virtualization
+Also, citations! Please !!
+
