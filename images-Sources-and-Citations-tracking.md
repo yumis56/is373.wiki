@@ -25,4 +25,7 @@ https://ubuntu.com/blog/containerization-vs-virtualization (count: 2)
 https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series.html (count: 1)
 - [amd-128-core.png](https://github.com/yumis56/is373/blob/main/images/amd-128-core.png)
 
+https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F (count: 1)
+- [git-stages.png](https://github.com/yumis56/is373/blob/dev/images/git-stages.png)
+
 
