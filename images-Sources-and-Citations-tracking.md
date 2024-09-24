@@ -1,10 +1,19 @@
 **Please list citations in this page, preferably with link to respective image file listed so that we can proofread more efficiently**
 If you create your own content, please list the respective image files, so that we can keep track of any missing citations
 ***
-## Untracked / placeholder images that will be replaced soon
+## Untracked / placeholder images
 (count: 2)
 - [docker-logo.png](https://github.com/yumis56/is373/blob/main/images/docker-logo.png)
 - [ubuntu-logo.png](https://github.com/yumis56/is373/blob/main/images/ubuntu-logo.png)
+
+## Logos
+(count:2)
+
+https://git-scm.com/
+- [git-logo.png](https://github.com/yumis56/is373/blob/main/images/git-logo.png)
+
+https://github.com/logos
+- [github-logo.png](https://github.com/yumis56/is373/blob/main/images/github-logo.png)
 
 ***
 ## Our Original Sources
