@@ -26,6 +26,8 @@ Yumi's screenshots (count: 5)
 
 ***
 ## Outside Sources
+https://middleware.io/blog/containerization/ (count:1)
+- [containerization-vs.-virtualization-768x420.png](https://github.com/yumis56/is373/blob/main/images/containerization-vs.-virtualization-768x420.png)
 
 https://ubuntu.com/blog/containerization-vs-virtualization (count: 2)
 - [app-sys-container.png](https://github.com/yumis56/is373/blob/main/images/app-sys-container.png)
