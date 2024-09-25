@@ -6,7 +6,13 @@ If you create your own content, please list the respective image files, so that 
 
 
 ## Logos
-(count:4)
+(count:6)
+
+https://commons.wikimedia.org/w/index.php?curid=24112652
+- [virtualbox-logo.png](https://github.com/yumis56/is373/blob/dev/images/virtualbox-logo.png)
+
+https://commons.wikimedia.org/w/index.php?curid=152772959
+- [virtualbox-logo-2024.png](https://github.com/yumis56/is373/blob/dev/images/virtualbox-logo-2024.png)
 
 https://www.docker.com/company/newsroom/media-resources/
 - [docker-logo.png](https://github.com/yumis56/is373/blob/main/images/docker-logo.png)
@@ -44,8 +50,4 @@ https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8
 https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F (count: 1)
 - [git-stages.png](https://github.com/yumis56/is373/blob/dev/images/git-stages.png)
 
-https://commons.wikimedia.org/w/index.php?curid=24112652 (count: 1)
-- [virtualbox-logo.png](https://github.com/yumis56/is373/blob/dev/images/virtualbox-logo.png)
 
-https://commons.wikimedia.org/w/index.php?curid=152772959 (count: 1)
-- [virtualbox-logo-2024.png](https://github.com/yumis56/is373/blob/dev/images/virtualbox-logo-2024.png)
