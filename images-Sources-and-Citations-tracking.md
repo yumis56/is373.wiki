@@ -2,12 +2,17 @@
 If you create your own content, please list the respective image files, so that we can keep track of any missing citations
 ***
 ## Untracked / placeholder images
-(count: 2)
-- [docker-logo.png](https://github.com/yumis56/is373/blob/main/images/docker-logo.png)
-- [ubuntu-logo.png](https://github.com/yumis56/is373/blob/main/images/ubuntu-logo.png)
+(count: 0)
+
 
 ## Logos
-(count:2)
+(count:4)
+
+https://www.docker.com/company/newsroom/media-resources/
+- [docker-logo.png](https://github.com/yumis56/is373/blob/main/images/docker-logo.png)
+
+https://en.m.wikipedia.org/wiki/File:UbuntuCoF.svg
+- [ubuntu-logo.png](https://github.com/yumis56/is373/blob/main/images/ubuntu-logo.png)
 
 https://git-scm.com/
 - [git-logo.png](https://github.com/yumis56/is373/blob/main/images/git-logo.png)
