@@ -10,8 +10,13 @@ More to be added later
   - Sponsored by Mike Rounds (R) and Chuck Schumer (D)
   - also, UFO renamed to UAP (UNIDENTIFIED ANOMALOUS PHENOMENA)
 
+- [Harvard UFO Research](https://www.nbcnews.com/politics/national-security/top-harvard-astronomer-studying-ufos-thanks-part-pentagon-report-n1276218)
+
 ***
 ### Videos
 
 - [(The Daily Show) Luis Elizondo - “Imminent: Inside the Pentagon's Hunt for UFOs”](https://www.youtube.com/watch?v=2OMGOvuJV5M)
   - Luis Elizondo is a former U.S. Army Counterintelligence Special Agent
+
+- [George Knapp - Underwater UFOs](https://youtu.be/29VigVNL6l0?feature=shared)
+  - new 'documentary' on netflix
